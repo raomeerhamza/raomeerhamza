@@ -1,15 +1,15 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Rao%20Meer%20Hamza&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Web%20Developer%20%7C%20Flutter%20%7C%20Unity%20Game%20Dev&descAlignY=55&descSize=16" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,50:2563eb,100:7c3aed&height=200&section=header&text=Rao%20Meer%20Hamza&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Web%20Developer%20%7C%20Flutter%20%7C%20Unity%20Game%20Dev&descAlignY=57&descSize=17" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=2F81F7&center=true&vCenter=true&width=520&lines=Aspiring+Software+Engineer;I+Build+Websites+for+Businesses;Flutter+%26+Unity+Developer" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=3B82F6&center=true&vCenter=true&width=560&lines=Aspiring+Software+Engineer;I+Build+Websites+for+Businesses;Flutter+%26+Unity+Developer;Open+to+Freelance+Projects" alt="Typing SVG" />
 
 **Software Engineering Undergraduate · Riphah International University · Sahiwal, Pakistan**
 
 ![Open To](https://img.shields.io/badge/OPEN%20TO-FREELANCE-brightgreen?style=for-the-badge)
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-MEER%20DEVELOPER-blue?style=for-the-badge)](https://muse.ai/s/meer-developer-portfolio-xaxu6hkxzxsoxtiq/yCHCW5kc8uQRsLrLQ-LZVfRnuLSNLGLiLr-dWehvenM)
-![Focus](https://img.shields.io/badge/FOCUS-WEB%20%26%20FLUTTER-orange?style=for-the-badge)
-![Profile Views](https://komarev.com/ghpvc/?username=raomeerhamza&label=Profile%20views&color=0e75b6&style=flat)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-MEER%20DEVELOPER-2563eb?style=for-the-badge)](https://muse.ai/s/meer-developer-portfolio-xaxu6hkxzxsoxtiq/yCHCW5kc8uQRsLrLQ-LZVfRnuLSNLGLiLr-dWehvenM)
+![Focus](https://img.shields.io/badge/FOCUS-WEB%20%26%20FLUTTER-7c3aed?style=for-the-badge)
+![Profile Views](https://komarev.com/ghpvc/?username=raomeerhamza&label=Profile%20views&color=2563eb&style=flat)
 
 </div>
 
@@ -21,9 +21,15 @@ I'm a Software Engineering student who builds **real products** — websites for
 
 - 🌐 Building business websites — restaurants, gyms, salons, shops & online stores
 - 📱 Flutter developer — clean UI, Firebase & REST APIs
-- 🎮 Unity 3D game developer — gameplay, waves, HUD systems
+- 🎮 Unity 3D game developer — gameplay systems, waves, HUD
 - 🎓 BS Software Engineering, Riphah International University, Sahiwal
 - 💼 Open to freelance projects and internships
+
+## 🔭 Currently Working On
+
+- 🚀 Growing **Meer Developer** — website design for businesses across Pakistan
+- 📱 Building apps with **Flutter + Firebase**
+- 🎮 Learning advanced **Unity** gameplay programming
 
 ---
 
@@ -77,7 +83,7 @@ I'm a Software Engineering student who builds **real products** — websites for
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Meer%20Developer-2F81F7?style=for-the-badge&logo=googlechrome&logoColor=white)](https://muse.ai/s/meer-developer-portfolio-xaxu6hkxzxsoxtiq/yCHCW5kc8uQRsLrLQ-LZVfRnuLSNLGLiLr-dWehvenM)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Meer%20Developer-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://muse.ai/s/meer-developer-portfolio-xaxu6hkxzxsoxtiq/yCHCW5kc8uQRsLrLQ-LZVfRnuLSNLGLiLr-dWehvenM)
 [![Email](https://img.shields.io/badge/Email-raomeerhamza2006%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:raomeerhamza2006@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-raomeerhamza-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/raomeerhamza)
 
@@ -89,6 +95,6 @@ I'm a Software Engineering student who builds **real products** — websites for
 
 *"Building real apps people actually use."*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,50:2563eb,100:7c3aed&height=100&section=footer" width="100%"/>
 
 </div>
