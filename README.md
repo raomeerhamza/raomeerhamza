@@ -40,24 +40,24 @@ I'm a Software Engineering student who builds **real products** — websites for
 <td width="50%">
 <a href="https://rana-mobile.netlify.app/"><img src="images/rana-mobile.jpg" width="100%" alt="RANA MOBILE"/></a>
 <br/><b>RANA MOBILE</b> — Live mobile-shop website with admin dashboard & WhatsApp ordering
-<br/>![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white) ![JS](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Node](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+<br/><img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML"/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JS"/> <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node"/>
 </td>
 <td width="50%">
 <a href="https://github.com/raomeerhamza/flappy-bird-2d-unity"><img src="images/flappy-bird.png" width="100%" alt="Flappy Bird 2D"/></a>
 <br/><b>Flappy Bird 2D</b> — Unity 2D game with score system & endless obstacles
-<br/>![Unity](https://img.shields.io/badge/Unity-100000?style=flat-square&logo=unity&logoColor=white) ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
+<br/><img src="https://img.shields.io/badge/Unity-100000?style=flat-square&logo=unity&logoColor=white" alt="Unity"/> <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white" alt="C#"/>
 </td>
 </tr>
 <tr>
 <td width="50%">
 <img src="images/escape-valley.jpg" width="100%" alt="Escape the Obstacle Valley"/>
 <br/><b>Escape the Obstacle Valley</b> — 3D runner game with random levels & coins
-<br/>![Unity](https://img.shields.io/badge/Unity-100000?style=flat-square&logo=unity&logoColor=white) ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
+<br/><img src="https://img.shields.io/badge/Unity-100000?style=flat-square&logo=unity&logoColor=white" alt="Unity"/> <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white" alt="C#"/>
 </td>
 <td width="50%">
 <img src="images/zombie-survival.jpg" width="100%" alt="Zombie Survival 3D"/>
 <br/><b>Zombie Survival 3D</b> — FPS zombie game with waves, shooting & pickups
-<br/>![Unity](https://img.shields.io/badge/Unity-100000?style=flat-square&logo=unity&logoColor=white) ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
+<br/><img src="https://img.shields.io/badge/Unity-100000?style=flat-square&logo=unity&logoColor=white" alt="Unity"/> <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white" alt="C#"/>
 </td>
 </tr>
 </table>
