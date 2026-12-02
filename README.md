@@ -50,12 +50,12 @@ I'm a Software Engineering student who builds **real products** — websites for
 </tr>
 <tr>
 <td width="50%">
-<img src="images/escape-valley.jpg" width="100%" alt="Escape the Obstacle Valley"/>
+<a href="https://github.com/raomeerhamza/escape-the-obstacle-valley-unity"><img src="images/escape-valley.jpg" width="100%" alt="Escape the Obstacle Valley"/></a>
 <br/><b>Escape the Obstacle Valley</b> — 3D runner game with random levels & coins
 <br/><img src="https://img.shields.io/badge/Unity-100000?style=flat-square&logo=unity&logoColor=white" alt="Unity"/> <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white" alt="C#"/>
 </td>
 <td width="50%">
-<img src="images/zombie-survival.jpg" width="100%" alt="Zombie Survival 3D"/>
+<a href="https://github.com/raomeerhamza/zombie-survival-3d-unity"><img src="images/zombie-survival.jpg" width="100%" alt="Zombie Survival 3D"/></a>
 <br/><b>Zombie Survival 3D</b> — FPS zombie game with waves, shooting & pickups
 <br/><img src="https://img.shields.io/badge/Unity-100000?style=flat-square&logo=unity&logoColor=white" alt="Unity"/> <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white" alt="C#"/>
 </td>
